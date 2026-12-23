@@ -3,7 +3,7 @@
 - **Mã đề:** 10
 - **Họ tên: Mai trọng Doanh**
 - **Lớp: CNTT4**
-- **Link repository:**
+- Link repository: [github.com/synnd/HN-K25-CNTT4_CTDL_GT_H01.git](https://github.com/synnd/HN-K25-CNTT4_CTDL_GT_H01.git)
 - **Hệ điều hành (Windows/macOS):Windown 11**
 - **Phiên bản Python (gõ `python --version`):3.1.14**
 
